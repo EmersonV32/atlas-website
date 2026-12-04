@@ -3,144 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ATLAS is a wearable AI museum guide built by Team Touchdown for WRO 2026 Future Innovators.">
-  <meta name="theme-color" content="#071f20">
-  <title>ATLAS | Art that speaks with you</title>
+  <meta name="description" content="Meet ATLAS, a wearable museum guide by Team Touchdown at Collège Bourget. Explore a visit shaped around your language, interests and questions.">
+  <meta name="theme-color" content="#073f3c">
+  <meta property="og:title" content="ATLAS | Your curiosity. Your visit.">
+  <meta property="og:description" content="A wearable museum guide that turns looking at art into a personal conversation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://emersonv32.github.io/atlas-website/">
+  <meta property="og:image" content="https://emersonv32.github.io/atlas-website/media/atlas-headset.webp">
+  <title>ATLAS | Your curiosity. Your visit.</title>
   <link rel="icon" href="atlas-logo.webp">
-  <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="main.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-header>
-    <a class="brand" href="#top" aria-label="ATLAS home">
-      <img src="atlas-logo.webp" alt="">
-      <span>ATLAS</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#experience">Experience</a>
-      <a href="#system">System</a>
-      <a href="#project">Project</a>
-    </nav>
-    <a class="header-cta" href="#demo">See the demo</a>
+    <a class="brand" href="#top" aria-label="ATLAS home"><img src="atlas-logo.webp" alt="" width="44" height="44"><span>ATLAS</span></a>
+    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#film">Film</a><a href="#project">Team</a></nav>
+    <a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
   </header>
-
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <div class="hero-art" aria-hidden="true">
-        <img src="mona-lisa.webp" alt="">
-        <img src="great-wave.webp" alt="">
-        <img src="ambassadors.webp" alt="">
-      </div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="hero-copy reveal is-visible">
-        <p class="eyebrow">WRO 2026 Future Innovators</p>
+      <div class="hero-copy">
+        <p class="eyebrow">Team Touchdown · Canada</p>
         <h1 id="hero-title">ATLAS</h1>
-        <p class="hero-line">Art that speaks with you.</p>
-        <p class="hero-summary">A wearable AI museum guide that sees the artwork, listens to the visitor, and turns curiosity into a continuing conversation.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#experience">Enter the experience</a>
-          <a class="button quiet" href="#system">Explore the system</a>
-        </div>
+        <p class="hero-line">Your curiosity.<br>Your visit.</p>
+        <p class="hero-summary">A wearable museum guide that turns looking at art into a personal conversation. Explore in your language, follow your interests, and ask the next question.</p>
+        <div class="hero-actions"><a class="button primary" href="#film">Watch the project film <span aria-hidden="true">↗</span></a><a class="button quiet" href="#experience">Explore the experience</a></div>
+        <p class="status-note"><span aria-hidden="true"></span> A working demonstrator, evolving through testing.</p>
       </div>
-      <a class="scroll-cue" href="#experience">Scroll to discover <span aria-hidden="true">↓</span></a>
+      <figure class="hero-photo"><img src="media/atlas-worn.webp" alt="A visitor wearing the ATLAS headset, with its camera beside the ear." width="900" height="1200" fetchpriority="high"><figcaption>The actual ATLAS headset, worn by a visitor.</figcaption></figure>
     </section>
+    <div class="support-line"><p>Developed by Team Touchdown at <strong>Collège Bourget</strong>, with the school’s collaboration and financial support.</p></div>
 
-    <section id="experience" class="intro-band">
+    <section id="experience" class="section intro-band">
       <div class="section-inner intro-layout reveal">
-        <p class="eyebrow">One guide, personal to every visitor</p>
-        <h2>Look. Ask. Keep exploring.</h2>
-        <p class="large-copy">ATLAS recognizes the work in front of you and keeps the thread of the conversation, so a simple follow-up can become a deeper encounter with art.</p>
+        <div><p class="eyebrow">A visit shaped around you</p><h2>Less following.<br>More discovering.</h2></div>
+        <div class="large-copy"><p>An artwork can spark a question that a fixed audio track never answers. ATLAS lets the visitor choose where the conversation goes.</p><p class="body-copy">Start with a language and a few preferences. Then look at an artwork, ask about it, and follow what catches your attention—its story, its technique, or a detail you had not noticed.</p></div>
       </div>
     </section>
-
-    <section class="journey-band" aria-labelledby="journey-title">
-      <div class="section-inner">
-        <div class="section-heading reveal">
-          <p class="eyebrow">The visitor journey</p>
-          <h2 id="journey-title">Curiosity is the interface.</h2>
-        </div>
-        <ol class="journey">
-          <li class="reveal"><span>01</span><h3>Choose your lens</h3><p>Set a language, comfort level, interests, and accessibility preferences.</p></li>
-          <li class="reveal"><span>02</span><h3>Face the artwork</h3><p>The wearable camera establishes the artwork context while keeping the visitor’s attention on the gallery.</p></li>
-          <li class="reveal"><span>03</span><h3>Start a dialogue</h3><p>Ask naturally, request a manual capture, or stay with an artwork long enough for ATLAS to offer more.</p></li>
-          <li class="reveal"><span>04</span><h3>Follow the idea</h3><p>Short-term context supports follow-up questions about the current work, artist, technique, and story.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="demo" class="artwork-stage" aria-labelledby="artwork-title">
-      <div class="artwork-visual reveal">
-        <img id="featured-artwork" src="mona-lisa.webp" alt="Mona Lisa">
-      </div>
-      <div class="artwork-copy reveal">
-        <p class="eyebrow">A conversation, not an audio track</p>
-        <h2 id="artwork-title">Every work opens a different door.</h2>
-        <p id="artwork-description">Begin with the familiar face, then ask about the painter, the landscape, or why the portrait still holds our attention.</p>
-        <div class="artwork-tabs" role="group" aria-label="Choose an artwork">
-          <button type="button" class="active" data-artwork="mona" aria-pressed="true">Mona Lisa</button>
-          <button type="button" data-artwork="wave" aria-pressed="false">The Great Wave</button>
-          <button type="button" data-artwork="ambassadors" aria-pressed="false">The Ambassadors</button>
+    <section class="section personalization-band" aria-labelledby="personal-title">
+      <div class="section-inner personalization-layout">
+        <figure class="dashboard-figure reveal"><img src="media/personalization-preview.webp" alt="An illustrated visitor dashboard showing different levels of familiarity with art." width="1400" height="788" loading="lazy"><figcaption>Personalization shown in the project film.</figcaption></figure>
+        <div class="reveal"><p class="eyebrow">Before the first question</p><h2 id="personal-title">Your lens<br>on the artwork.</h2><p>Personalization changes how the story is told—not just which language you hear.</p>
+          <ul class="feature-list"><li><strong>Your language</strong><span>Explore in a language you are comfortable using.</span></li><li><strong>Your interests</strong><span>Follow stories, history, technique, symbolism, or the details that draw you in.</span></li><li><strong>Your level and pace</strong><span>Choose your familiarity with art, simpler wording, audio description, or a slower speaking pace.</span></li></ul>
         </div>
       </div>
     </section>
+    <section class="section journey-band" aria-labelledby="journey-title"><div class="section-inner">
+      <div class="section-heading reveal"><p class="eyebrow">The visitor journey</p><h2 id="journey-title">Look. Ask.<br>Keep exploring.</h2></div>
+      <ol class="journey"><li class="reveal"><span>01</span><h3>Make it yours</h3><p>Choose a language, interests, and explanation preferences on the visitor dashboard.</p></li><li class="reveal"><span>02</span><h3>Meet your guide</h3><p>Start the visit and say “Hey Atlas” or “Bonjour Atlas” to hear the introduction.</p></li><li class="reveal"><span>03</span><h3>Follow your curiosity</h3><p>Look at an artwork or request a capture, then ask what you would like to know.</p></li><li class="reveal"><span>04</span><h3>Continue the conversation</h3><p>Ask a follow-up, accept a suggestion, or move to another work while keeping the thread of your visit.</p></li></ol>
+    </div></section>
 
-    <section id="system" class="system-band" aria-labelledby="system-title">
-      <div class="section-inner">
-        <div class="section-heading split-heading reveal">
-          <div><p class="eyebrow">Inside ATLAS</p><h2 id="system-title">Designed as one responsive system.</h2></div>
-          <p>Edge hardware handles the live museum experience while carefully scoped cloud services support speech and language intelligence.</p>
-        </div>
-        <div class="system-grid">
-          <article class="system-item reveal"><img src="stories.webp" alt=""><div><span>01</span><h3>Vision</h3><p>Artwork recognition and manual capture establish what the visitor is looking at.</p></div></article>
-          <article class="system-item reveal"><img src="technique.webp" alt=""><div><span>02</span><h3>Conversation</h3><p>Speech recognition, retrieval, and language generation turn a question into an informed response.</p></div></article>
-          <article class="system-item reveal"><img src="symbols.webp" alt=""><div><span>03</span><h3>Guidance</h3><p>Short-term context and visitor preferences keep the answer relevant without replacing museum staff.</p></div></article>
-        </div>
-      </div>
-    </section>
+    <section id="film" class="section film-band" aria-labelledby="film-title"><div class="section-inner">
+      <div class="split-heading section-heading reveal"><div><p class="eyebrow">Watch ATLAS</p><h2 id="film-title">The experience,<br>in view.</h2></div><p>A project film introducing the visitor journey, personalization, and the hardware behind ATLAS.</p></div>
+      <figure class="film-figure reveal"><video controls playsinline preload="none" poster="media/film-poster.webp" width="1920" height="1080" aria-label="ATLAS illustrated project film" aria-describedby="film-caption"><source src="media/atlas-project-film.mp4" type="video/mp4">Your browser cannot play this video. <a href="media/atlas-project-film.mp4">Open the project film</a>.</video><figcaption id="film-caption">An illustrated walkthrough of the ATLAS experience. The museum scenes and dialogue illustrate the experience; this is not an unedited live Q&amp;A recording.</figcaption></figure>
+      <details class="film-summary"><summary>What the film shows</summary><p>A visitor discovers the headset, chooses preferences on a dashboard, explores an illustrated conversation beside the Mona Lisa, and sees the camera, headset, computing unit, battery, and custom housing that make up the system.</p></details>
+    </div></section>
 
-    <section class="languages-band" aria-labelledby="languages-title">
-      <div class="section-inner languages-layout reveal">
-        <div><p class="eyebrow">Built for more visitors</p><h2 id="languages-title">Meet people in their language.</h2></div>
-        <div class="languages-list">
-          <ul aria-label="Featured supported languages">
-            <li>English</li><li>Francais</li><li>Espanol</li><li>Italiano</li><li>العربية</li><li>繁體中文</li>
-          </ul>
-          <p>20 languages available on demand.</p>
-        </div>
-      </div>
-    </section>
+    <section id="system" class="section system-band" aria-labelledby="system-title"><div class="section-inner">
+      <div class="split-heading section-heading reveal"><div><p class="eyebrow">The actual hardware</p><h2 id="system-title">Built to leave<br>your eyes on art.</h2></div><p>A wearable camera and headset connect to a computing unit. Artwork information and speech services work together to support the conversation.</p></div>
+      <div class="hardware-grid"><figure class="hardware-main reveal"><img src="media/atlas-headset.webp" alt="The assembled ATLAS headset and camera on a workbench." width="1400" height="1050" loading="lazy"><figcaption>The assembled headset and camera.</figcaption></figure><figure class="hardware-detail reveal"><img src="media/atlas-computing.webp" alt="ATLAS’s NVIDIA Jetson computing unit with its cooling fan and connectors." width="1000" height="750" loading="lazy"><figcaption>The NVIDIA Jetson computing unit.</figcaption></figure></div>
+      <div class="system-grid"><article class="system-item reveal"><span>Vision</span><h3>Find the subject.</h3><p>Artwork recognition and manual capture help establish which work the visitor is exploring.</p></article><article class="system-item reveal"><span>Conversation</span><h3>Keep the question going.</h3><p>Prepared artwork information and conversational guidance support questions, follow-ups, and suggestions.</p></article><article class="system-item reveal"><span>Personalization</span><h3>Make the explanation fit.</h3><p>Visitor preferences shape the wording, subject, and pace of the experience.</p></article></div>
+      <p class="processing-note">ATLAS combines local computing with cloud services for some speech and language processing.</p>
+    </div></section>
 
-    <section id="project" class="project-band" aria-labelledby="project-title">
-      <div class="section-inner project-layout">
-        <div class="project-copy reveal">
-          <p class="eyebrow">The project</p>
-          <h2 id="project-title">Built by students. Tested in the real world.</h2>
-          <p>Team Touchdown at College Bourget is developing ATLAS for WRO 2026 Future Innovators: combining industrial design, embedded computing, computer vision, conversational AI, and a museum-ready visitor experience.</p>
-        </div>
-        <dl class="project-facts reveal">
-          <div><dt>Platform</dt><dd>NVIDIA Jetson</dd></div>
-          <div><dt>Experience</dt><dd>Wearable, voice-first</dd></div>
-          <div><dt>Knowledge</dt><dd>Curated museum content</dd></div>
-          <div><dt>Goal</dt><dd>Make art easier to approach</dd></div>
-        </dl>
-      </div>
-    </section>
+    <section class="languages-band" aria-labelledby="languages-title"><div class="section-inner languages-layout reveal"><div><p class="eyebrow">Languages tested by our team</p><h2 id="languages-title">A familiar language.<br>A new perspective.</h2></div><div class="languages-list"><ul aria-label="Team-tested languages"><li>English</li><li lang="fr">Français</li><li lang="es">Español</li><li lang="it">Italiano</li><li lang="zh">中文</li><li lang="ar" dir="rtl">العربية</li></ul><p>English · French · Spanish · Italian · Chinese · Arabic</p></div></div></section>
 
-    <section class="closing-band">
-      <div class="section-inner closing-copy reveal">
-        <img src="atlas-logo.webp" alt="ATLAS logo">
-        <p class="eyebrow">The museum stays at the center</p>
-        <h2>ATLAS helps the next question happen.</h2>
-        <a class="button primary" href="#top">Return to the beginning</a>
-      </div>
-    </section>
+    <section id="artworks" class="artwork-stage" aria-labelledby="artwork-title"><div class="artwork-visual"><img id="featured-artwork" src="mona-lisa.webp" alt="Mona Lisa" width="900" height="1100" loading="lazy"></div><div class="artwork-copy"><p class="eyebrow">Different artworks. Different questions.</p><h2 id="artwork-title">Where would<br>you begin?</h2><p id="artwork-description" aria-live="polite">Start with the portrait, then follow a question about its painter, its setting, or the details that catch your eye.</p><div class="artwork-tabs" role="group" aria-label="Choose an artwork"><button type="button" class="active" data-artwork="mona" aria-pressed="true">Mona Lisa</button><button type="button" data-artwork="wave" aria-pressed="false">The Great Wave off Kanagawa</button><button type="button" data-artwork="starry" aria-pressed="false">The Starry Night</button><button type="button" data-artwork="liberty" aria-pressed="false">Liberty Leading the People</button></div><p class="gallery-note">Artwork examples. This gallery does not connect to the wearable.</p></div></section>
+
+    <section id="project" class="section project-band" aria-labelledby="project-title"><div class="section-inner"><div class="split-heading section-heading reveal"><div><p class="eyebrow">Team Touchdown · Canada</p><h2 id="project-title">Student-built.<br>Driven by curiosity.</h2></div><p>Created at Collège Bourget for WRO 2026 Future Innovators, ATLAS brings together product design, embedded computing, computer vision, and conversational AI.</p></div><div class="team-grid"><article class="team-member reveal"><span>Project lead · Co-founder</span><h3>Emerson Lin</h3></article><article class="team-member reveal"><span>Co-founder</span><h3>Alex Zhu</h3></article><article class="team-member reveal"><span>Co-founder</span><h3>Zachary Wu</h3></article></div><div class="collaboration reveal"><p class="eyebrow">Growing through collaboration</p><h3>Supported by Collège Bourget.</h3><p>Collège Bourget collaborates on the project and provides financial support. ATLAS has also attracted interest from museums and investors, opening conversations about where the experience could go next.</p><p class="subtle">Museum and investor interest is exploratory; no additional institutional partnerships are announced.</p></div></div></section>
+
+    <section class="section education-band" aria-labelledby="education-title"><div class="section-inner education-layout reveal"><div><p class="eyebrow">A future direction</p><h2 id="education-title">Beyond the gallery.<br>Toward learning.</h2></div><div><p class="large-copy">What if the same personal guidance could help a student find their next step?</p><p>We are exploring how the ATLAS approach could extend into education: supporting writing, explaining maths step by step, and adapting explanations to different learning needs.</p><p class="subtle">This is a future direction for the project. Educators would help shape the content, approach, and evaluation.</p></div></div></section>
+
+    <section id="contact" class="section contact-band" aria-labelledby="contact-title"><div class="section-inner contact-layout reveal"><div><p class="eyebrow">Let’s explore what comes next</p><h2 id="contact-title">Start a<br>conversation.</h2><p>Interested in a demonstration, a school collaboration, or a museum conversation? Get in touch with Emerson.</p></div><div class="contact-links"><a class="contact-email" href="mailto:emerson.lin@icloud.com">emerson.lin@icloud.com <span aria-hidden="true">↗</span></a><a class="contact-phone" href="tel:+15148387816">514-838-7816</a><p>Emerson Lin<br>Project Lead · Co-founder</p><a class="button primary" href="mailto:emerson.lin@icloud.com?subject=ATLAS%20demonstration%20or%20collaboration">Discuss a demonstration</a></div></div></section>
   </main>
-
-  <footer>
-    <strong>ATLAS</strong>
-    <span>Team Touchdown · College Bourget · WRO 2026</span>
-    <a href="https://github.com/EmersonV32/atlas-website">About this website</a>
-  </footer>
+  <footer><a class="brand" href="#top"><img src="atlas-logo.webp" alt="" width="40" height="40"><strong>ATLAS</strong></a><span>Team Touchdown · Collège Bourget · WRO 2026</span><a href="https://github.com/EmersonV32/atlas-website">About this website</a></footer>
 </body>
 </html>
