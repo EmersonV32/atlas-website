@@ -13,6 +13,10 @@ configuration and model files do not belong in this repository.
 - `index.html`: content, team, contact information, film and sections.
 - `styles.css`: responsive layout and reduced-motion rules.
 - `main.js`: artwork gallery and optional reveal effects.
+- `translations.js`: complete page-text dictionaries for English, French,
+  Spanish, Italian, Chinese and Arabic. Keys are the original English strings;
+  update every dictionary when changing site copy. `english-strings.json`
+  is the corresponding source-key inventory.
 - `media/`: selected project photographs, film, film frames and artwork images.
 
 The film uses native controls and loads on request; there is no autoplay,
@@ -33,6 +37,30 @@ and investor interest, are stated on the owner’s confirmation. No unnamed
 institution is presented as a confirmed partner. The language list reflects the
 team’s testing report; it is not an independent certification. Education is
 clearly presented as a future direction.
+
+## Photo and language update
+
+The owner confirmed that their portrait should remain, with acne retouched.
+The displayed portrait uses a subtly retouched sibling asset. The headset and
+computing-unit images use AI-assisted neutral-background edits, with the actual
+hardware retained as the reference. Original image assets remain available.
+These are presentation photographs, not a technical diagram or evidence of a
+new hardware revision. Additional visitor images were supplied by the owner
+and cropped/resized for the site; no names or testimonials were inferred.
+
+Both the header language selector and the six language buttons translate page
+copy, image descriptions, navigation, metadata and dynamic artwork descriptions.
+Arabic uses right-to-left layout. The selected language survives reload via
+the optional `?lang=` query parameter. The base Pages URL is unchanged.
+Video audio and text baked into photographs remain in their original language,
+as stated beside the language controls. Translations are editorial drafts;
+native-speaker review is recommended before formal institutional distribution.
+
+Verified this update in the browser: all language controls, reload retention,
+all four artworks in French, Arabic direction, desktop and narrow-screen
+overflow, loaded visitor images, and absence of console errors. Local checks
+also verify translation-key parity, media/anchor references and JavaScript
+syntax. These website changes do not modify the ATLAS runtime or Jetson.
 
 ## Verification
 

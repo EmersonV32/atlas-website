@@ -9,18 +9,19 @@
   <meta property="og:description" content="A wearable museum guide that turns looking at art into a personal conversation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://emersonv32.github.io/atlas-website/">
-  <meta property="og:image" content="https://emersonv32.github.io/atlas-website/media/atlas-headset.webp">
+  <meta property="og:image" content="https://emersonv32.github.io/atlas-website/media/atlas-headset-clean.webp">
   <title>ATLAS | Your curiosity. Your visit.</title>
   <link rel="icon" href="atlas-logo.webp">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="main.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="translations.js?v=3" defer></script>
+  <script src="main.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-header>
     <a class="brand" href="#top" aria-label="ATLAS home"><img src="atlas-logo.webp" alt="" width="44" height="44"><span>ATLAS</span></a>
     <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#film">Film</a><a href="#project">Team</a></nav>
-    <a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    <div class="header-tools"><label class="language-control"><span class="sr-only">Website language</span><select id="language-select" aria-label="Website language"><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="zh">中文</option><option value="ar">العربية</option></select></label><a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
   </header>
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
@@ -32,7 +33,7 @@
         <div class="hero-actions"><a class="button primary" href="#film">Watch the project film <span aria-hidden="true">↗</span></a><a class="button quiet" href="#experience">Explore the experience</a></div>
         <p class="status-note"><span aria-hidden="true"></span> A working demonstrator, evolving through testing.</p>
       </div>
-      <figure class="hero-photo"><img src="media/atlas-worn.webp" alt="A visitor wearing the ATLAS headset, with its camera beside the ear." width="900" height="1200" fetchpriority="high"><figcaption>The actual ATLAS headset, worn by a visitor.</figcaption></figure>
+      <figure class="hero-photo"><img src="media/atlas-worn-retouched.webp" alt="A visitor wearing the ATLAS headset, with its camera beside the ear." width="900" height="1200" fetchpriority="high"><figcaption>The actual ATLAS headset, worn by a visitor.</figcaption></figure>
     </section>
     <div class="support-line"><p>Developed by Team Touchdown at <strong>Collège Bourget</strong>, with the school’s collaboration and financial support.</p></div>
 
@@ -50,6 +51,7 @@
         </div>
       </div>
     </section>
+    <section class="section visitors-band" aria-labelledby="visitors-title"><div class="section-inner"><div class="section-heading"><p class="eyebrow">People wearing ATLAS</p><h2 id="visitors-title">Different visitors.<br>One conversation at a time.</h2></div><div class="visitors-grid"><figure><img src="media/visitor-02.webp" alt="A smiling visitor wearing the ATLAS camera headset." width="1000" height="1078" loading="lazy"></figure><figure><img src="media/visitor-03.webp" alt="A visitor with glasses wearing ATLAS beside a neutral wall." width="687" height="1280" loading="lazy"></figure><figure><img src="media/visitor-04.webp" alt="A visitor in a red sweater wearing the ATLAS headset." width="1000" height="1238" loading="lazy"></figure></div><p class="gallery-note">Photographs of visitors wearing the actual headset.</p></div></section>
     <section class="section journey-band" aria-labelledby="journey-title"><div class="section-inner">
       <div class="section-heading reveal"><p class="eyebrow">The visitor journey</p><h2 id="journey-title">Look. Ask.<br>Keep exploring.</h2></div>
       <ol class="journey"><li class="reveal"><span>01</span><h3>Make it yours</h3><p>Choose a language, interests, and explanation preferences on the visitor dashboard.</p></li><li class="reveal"><span>02</span><h3>Meet your guide</h3><p>Start the visit and say “Hey Atlas” or “Bonjour Atlas” to hear the introduction.</p></li><li class="reveal"><span>03</span><h3>Follow your curiosity</h3><p>Look at an artwork or request a capture, then ask what you would like to know.</p></li><li class="reveal"><span>04</span><h3>Continue the conversation</h3><p>Ask a follow-up, accept a suggestion, or move to another work while keeping the thread of your visit.</p></li></ol>
@@ -63,12 +65,12 @@
 
     <section id="system" class="section system-band" aria-labelledby="system-title"><div class="section-inner">
       <div class="split-heading section-heading reveal"><div><p class="eyebrow">The actual hardware</p><h2 id="system-title">Built to leave<br>your eyes on art.</h2></div><p>A wearable camera and headset connect to a computing unit. Artwork information and speech services work together to support the conversation.</p></div>
-      <div class="hardware-grid"><figure class="hardware-main reveal"><img src="media/atlas-headset.webp" alt="The assembled ATLAS headset and camera on a workbench." width="1400" height="1050" loading="lazy"><figcaption>The assembled headset and camera.</figcaption></figure><figure class="hardware-detail reveal"><img src="media/atlas-computing.webp" alt="ATLAS’s NVIDIA Jetson computing unit with its cooling fan and connectors." width="1000" height="750" loading="lazy"><figcaption>The NVIDIA Jetson computing unit.</figcaption></figure></div>
+      <div class="hardware-grid"><figure class="hardware-main reveal"><img src="media/atlas-headset-clean.webp" alt="The assembled ATLAS headset and camera against a neutral background." width="1400" height="1050" loading="lazy"><figcaption>The assembled headset and camera.</figcaption></figure><figure class="hardware-detail reveal"><img src="media/atlas-computing-clean.webp" alt="ATLAS’s NVIDIA Jetson computing unit with its cooling fan and connectors." width="1000" height="750" loading="lazy"><figcaption>The NVIDIA Jetson computing unit.</figcaption></figure></div>
       <div class="system-grid"><article class="system-item reveal"><span>Vision</span><h3>Find the subject.</h3><p>Artwork recognition and manual capture help establish which work the visitor is exploring.</p></article><article class="system-item reveal"><span>Conversation</span><h3>Keep the question going.</h3><p>Prepared artwork information and conversational guidance support questions, follow-ups, and suggestions.</p></article><article class="system-item reveal"><span>Personalization</span><h3>Make the explanation fit.</h3><p>Visitor preferences shape the wording, subject, and pace of the experience.</p></article></div>
       <p class="processing-note">ATLAS combines local computing with cloud services for some speech and language processing.</p>
     </div></section>
 
-    <section class="languages-band" aria-labelledby="languages-title"><div class="section-inner languages-layout reveal"><div><p class="eyebrow">Languages tested by our team</p><h2 id="languages-title">A familiar language.<br>A new perspective.</h2></div><div class="languages-list"><ul aria-label="Team-tested languages"><li>English</li><li lang="fr">Français</li><li lang="es">Español</li><li lang="it">Italiano</li><li lang="zh">中文</li><li lang="ar" dir="rtl">العربية</li></ul><p>English · French · Spanish · Italian · Chinese · Arabic</p></div></div></section>
+    <section class="languages-band" aria-labelledby="languages-title"><div class="section-inner languages-layout reveal"><div><p class="eyebrow">Languages tested by our team</p><h2 id="languages-title">A familiar language.<br>A new perspective.</h2></div><div class="languages-list"><ul aria-label="Team-tested languages"><li><button type="button" data-language="en" lang="en" aria-pressed="true">English</button></li><li><button type="button" data-language="fr" lang="fr" aria-pressed="false">Français</button></li><li><button type="button" data-language="es" lang="es" aria-pressed="false">Español</button></li><li><button type="button" data-language="it" lang="it" aria-pressed="false">Italiano</button></li><li><button type="button" data-language="zh" lang="zh" aria-pressed="false">中文</button></li><li><button type="button" data-language="ar" lang="ar" dir="rtl" aria-pressed="false">العربية</button></li></ul><p>Choose a language to read this website. The project film and text inside photographs remain in their original language.</p></div></div></section>
 
     <section id="artworks" class="artwork-stage" aria-labelledby="artwork-title"><div class="artwork-visual"><img id="featured-artwork" src="mona-lisa.webp" alt="Mona Lisa" width="900" height="1100" loading="lazy"></div><div class="artwork-copy"><p class="eyebrow">Different artworks. Different questions.</p><h2 id="artwork-title">Where would<br>you begin?</h2><p id="artwork-description" aria-live="polite">Start with the portrait, then follow a question about its painter, its setting, or the details that catch your eye.</p><div class="artwork-tabs" role="group" aria-label="Choose an artwork"><button type="button" class="active" data-artwork="mona" aria-pressed="true">Mona Lisa</button><button type="button" data-artwork="wave" aria-pressed="false">The Great Wave off Kanagawa</button><button type="button" data-artwork="starry" aria-pressed="false">The Starry Night</button><button type="button" data-artwork="liberty" aria-pressed="false">Liberty Leading the People</button></div><p class="gallery-note">Artwork examples. This gallery does not connect to the wearable.</p></div></section>
 
